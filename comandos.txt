@@ -1,0 +1,13 @@
+Comandos utilizados:
+
+3. Tornar o arquivo executável:
+chmod +x calculadora.sh
+
+4. Definir permissões (apenas proprietário com escrita, outros com leitura):
+chmod 644 calculadora.sh
+
+5. Executar o script:
+./calculadora.sh
+
+Verificação das permissões:
+ls -l calculadora.sh
